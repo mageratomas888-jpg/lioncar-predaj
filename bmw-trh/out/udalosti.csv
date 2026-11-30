@@ -1,4 +1,16 @@
 datum,zdroj,udalost,dealer,model,motorizacia,palivo,nazov,typ,rok,km,vin,cennikova_cena,cena_pred,cena_po,dni_v_ponuke
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 3,320d xDrive · 140 kW,Diesel,BMW 320d xDrive Touring,Jazdené,2024,64447,WBA31FZ050FT56471,,39990,41955,101
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 3,330d xDrive · 210 kW,Diesel,BMW 330d xDrive,Jazdené,2021,34725,WBA5Y11040FL82255,,41995,43955,165
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 3,M340d xDrive · 250 kW,Diesel,BMW M340d xDrive Touring,Manažérske,2024,12817,WBA61FZ010FU06294,90642,65867,68867,368
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 4,420d xDrive · 140 kW,Diesel,BMW 420d xDrive Gran Coupé,Jazdené,2023,35393,WBA31AX010FR43207,76054,42965,44965,370
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 5,550e xDrive · 230 kW,Hybrid,BMW 550e xDrive Sedan,Jazdené,2025,20020,WBA11FK070CU95682,,79990,93544,300
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 8,M850i xDrive · 390 kW,Benzín,BMW M850i xDrive Coupé,Jazdené,2020,80855,WBABC41040CE02172,138027,59976,58976,368
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,Rad 8,M850i xDrive · 390 kW,Benzín,BMW M850i xDrive GranCoupé,Jazdené,2022,35708,WBAGV810X0CK35076,,68990,69575,187
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,X1,X1 23d xDrive · 145 kW,Diesel,BMW X1 xDrive23d,Jazdené,2023,25040,WBA51EG0005Y08323,,39990,42985,187
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d,Jazdené,2022,122537,WBAJU810309L41813,104071,45995,49995,158
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,X5,X5 40d xDrive · 250 kW,Diesel,BMW X5 xDrive40d,Jazdené,2021,75919,WBATH410509J52232,105875,47995,57955,360
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,X5,X5 40d xDrive · 259 kW,Diesel,BMW X5 xDrive40d,Jazdené,2025,22062,WBA21EV0109Z57547,126659,89990,99956,368
+2026-11-30,Weby dealerov,Zmena ceny,LION CAR,X7,X7 M50i · 390 kW,Benzín,BMW X7 M50i,Jazdené,2020,72824,WBACX61000LE34444,,59990,59984,741
 2026-11-28,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,Rad 5,540d xDrive · 223 kW,Diesel,BMW 540d xDrive Touring,Nové,,0,47588,101029,,74858,9
 2026-11-28,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,iX1,iX1 30 xDrive · 225 kW,Elektro,BMW iX1 xDrive30,Manažérske,2023,46934,WBY61EF0605X82012,57542,,36990,3
 2026-11-28,Weby dealerov,Zmena ceny,T.O.B. + MD-Bavaria,X2,X2 20d xDrive · 110 kW,Diesel,BMW X2 xDrive20d,Manažérske,2025,22879,WBA51GN0705272517,61180,41990,41500,346
