@@ -1,4 +1,45 @@
 datum,zdroj,udalost,dealer,model,motorizacia,palivo,nazov,typ,rok,km,vin,cennikova_cena,cena_pred,cena_po,dni_v_ponuke
+2026-12-24,Weby dealerov,Zmena ceny,Regnum PO + KE,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d mHEV A/T,Jazdené,2021,57336,WBAJU810509G25530,,47500,46000,35
+2026-12-24,Weby dealerov,Nové v ponuke,Regnum PO + KE,X6,X6 30d xDrive · 210 kW,Diesel,BMW X6 X6 xDrive30d,Jazdené,2023,138972,WBAGT810409P43059,,,41000,0
+2026-12-24,Weby dealerov,Zmena ceny,Regnum PO + KE,X7,X7 40d xDrive · 259 kW,Diesel,BMW X7 xDrive 40d mHEV A/T,Jazdené,2023,61828,WBA21EN0309S28529,,77500,75000,35
+2026-12-24,Weby dealerov,Zmena ceny,Regnum PO + KE,X7,X7 40d xDrive · 259 kW,Diesel,BMW X7 xDrive 40d mHEV A/T,Jazdené,2024,33804,WBA21EN0009U96776,,82000,80000,35
+2026-12-24,Weby dealerov,Nové v ponuke,Regnum PO + KE,M8,M8 Competiton xDrive · 460 kW,Benzín,BMW M8 Competiton xDrive,Jazdené,2022,72937,WBSGV01010CL20921,,,79900,0
+2026-12-24,Weby dealerov,Zmena ceny,LION CAR,Rad 4,420d xDrive · 140 kW,Diesel,BMW 420d xDrive Gran Coupé,Jazdené,2023,35393,WBA31AX010FR43207,76054,40990,42965,394
+2026-12-24,Weby dealerov,Rezervované,LION CAR,Rad 7,740d xDrive · 230 kW,Diesel,BMW 740d xDrive Sedan,Nové,,0,3828455,163904,,156394,28
+2026-12-24,Weby dealerov,Zmena ceny,LION CAR,Rad 8,M850i xDrive · 390 kW,Benzín,BMW M850i xDrive GranCoupé,Jazdené,2022,35708,WBAGV810X0CK35076,,69575,69950,211
+2026-12-24,Weby dealerov,Zmena ceny,LION CAR,X5,X5 40d xDrive · 250 kW,Diesel,BMW X5 xDrive40d,Jazdené,2025,22491,WBA21EV0409Z85441,134443,85990,80000,148
+2026-12-24,Weby dealerov,Rezervované,LION CAR,X5,X5 M60i xDrive · 390 kW,Benzín,BMW X5 M60i xDrive,Nové,,0,WBA31EU0X09507725,155300,,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,Rad 2,225e xDrive · 180 kW,Hybrid,BMW 225e xDrive Active Tourer,Nové,,0,22134,62204,51800,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,Rad 3,M340i xDrive · 275 kW,Benzín,BMW M340i xDrive Sedan,Nové,,0,N321459,89646,79000,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,Rad 5,540d xDrive · 223 kW,Diesel,BMW 540d xDrive Sedan,Nové,,0,22592,103139,88000,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,Rad 5,540d xDrive · 223 kW,Diesel,BMW 540d xDrive Touring,Nové,,0,0995530,101054,92000,,28
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,Rad 5,550e xDrive · 360 kW,Hybrid,BMW 550e xDrive Sedan,Nové,,0,CY01567,110161,96000,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,i5,i5 40 xDrive · 290 kW,Elektro,BMW i5 xDrive40 Touring,Nové,,0,22126,104583,91000,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,iX1,iX1 20 eDrive · 150 kW,Elektro,BMW iX1 eDrive20,Nové,,0,0987174,63769,55259,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Nové,,0,0992649,74393,61383,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X3,X3 30e xDrive · 220 kW,Hybrid,BMW X3 30e xDrive,Nové,,0,0992650,83275,69265,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 xDrive 20d,Nové,,0,N454221,79897,69900,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Nové,,0,0989881,81571,76500,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X6,X6 M60i xDrive · 390 kW,Benzín,BMW X6 M60i xDrive,Nové,,0,Y152459,151179,128900,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,X7,X7 40d xDrive · 259 kW,Diesel,BMW X7 xDrive 40d,Nové,,0,0995513,140387,119900,,29
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,M4,M4 M Competition xDrive · 390 kW,Benzín,BMW M4 Competition M xDrive Coupé,Nové,,0,S128456,127158,111900,,35
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),LION CAR,iX3,iX3 40 · 235 kW,Elektro,BMW iX3 40,Nové,,0,0994366,72231,69221,,28
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),Bavaria BA + TT,Rad 1,120 · 115 kW,Benzín,BMW 120,Jazdené,2024,34500,WBA81GE0507R64633,,24900,,16
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),Bavaria BA + TT,Rad 3,318d · 110 kW,Diesel,BMW 318d Sedan,Jazdené,2023,48000,WBA28FU0708E04882,,30900,,16
+2026-12-24,Weby dealerov,Zmizlo z ponuky (predané),Auto Palace Bratislava,X5,X5 30d xDrive · 219 kW,Diesel,BMW X5 xDrive30d,Predvádzacie,2026,10000,WBA11EV0909200956,115811,78499,,140
+2026-12-24,Portál BMW (jazdené),Zmena ceny,LION CAR,X5,X5 40d xDrive · 250 kW,Diesel,BMW X5 xDrive40d,Jazdené,2025,22491,WBA21EV0409Z85441,134443,87985,80000,148
+2026-12-24,Portál BMW (jazdené),Zmena ceny,LION CAR,Rad 8,M850i xDrive · 390 kW,Benzín,BMW M850i xDrive GranCoupé,Jazdené,2022,35708,WBAGV810X0CK35076,,69575,69950,211
+2026-12-24,Portál BMW (jazdené),Zmena ceny,LION CAR,Rad 4,420d xDrive · 140 kW,Diesel,BMW 420d xDrive Gran Coupé,Jazdené,2023,35393,WBA31AX010FR43207,76054,44965,42965,394
+2026-12-24,Portál BMW (jazdené),Zmizlo z ponuky (predané),Bavaria TT,X1,X1 25e xDrive · 100 kW,Hybrid,BMW X1 xDrive25e,Jazdené,2024,43175,WBA21EF0705Z11372,58132,35990,,52
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI 3-dverové Cooper S · 150 kW,Benzín,MINI Cooper S,Jazdené,2025,1792,WMW21GD0602Y07763,39866,33400,33200,45
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI Countryman Countryman S ALL4 · 150 kW,Benzín,MINI Countryman S ALL4,Jazdené,2025,18649,WMW21GA0X07U88522,48760,37900,37200,128
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI 5-dverové Cooper 5-dverové S · 150 kW,Benzín,MINI Cooper 5-dverové S,Jazdené,2025,2156,WMW51GD0302Y07295,41869,36200,35900,34
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI Countryman Countryman S ALL4 · 150 kW,Benzín,MINI Countryman S ALL4,Jazdené,2026,14113,WMW21GA0907V36138,51146,43900,41900,9
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI Countryman Countryman S ALL4 · 150 kW,Benzín,MINI Countryman S ALL4,Jazdené,2025,12717,WMW21GA0507U87388,48760,38900,38400,9
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI 3-dverové John Cooper Works · 170 kW,Benzín,MINI John Cooper Works,Jazdené,2025,6881,WMW31GD0002X85005,42837,33990,33800,30
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI Countryman Countryman C · 115 kW,Benzín,MINI Countryman C,Jazdené,2025,13213,WMW11GA0907T12718,,29900,29600,289
+2026-12-24,Portál BMW (jazdené),Zmena ceny,BMW Slovenská republika,MINI,MINI 3-dverové Cooper S · 150 kW,Benzín,MINI Cooper S,Jazdené,2024,11406,WMW21GD0X02W27931,40943,27900,27400,292
+2026-12-24,Portál BMW (jazdené),Zmizlo z ponuky (predané),Auto Palace Bratislava,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d,Jazdené,2025,10000,WBA11EV0909200956,115441,78499,,140
 2026-12-23,Weby dealerov,Nové v ponuke,T.O.B. + MD-Bavaria,Rad 5,530d xDrive · 195 kW,Diesel,BMW 530d xDrive,Jazdené,2019,89246,#28622810,82260,,25900,0
 2026-12-23,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,X2,X2 20d xDrive · 140 kW,Diesel,BMW X2 xDrive20d,Jazdené,2018,58876,WBAYL11000EF89584,61690,,19990,15
 2026-12-23,Weby dealerov,Označené ako predané,T.O.B. + MD-Bavaria,X7,X7 40d xDrive · 259 kW,Diesel,BMW X7 xDrive40d,Nové,,0,WBA21EN0309493189,147346,,119990,34
