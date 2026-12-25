@@ -1,4 +1,20 @@
 datum,zdroj,udalost,dealer,model,motorizacia,palivo,nazov,typ,rok,km,vin,cennikova_cena,cena_pred,cena_po,dni_v_ponuke
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,Rad 5,520d xDrive · 140 kW,Diesel,BMW Rad 5 520d mHEV xDrive A/T,Jazdené,2023,19441,WBA51BL000WY12855,,59900,62000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,Rad 5,520d xDrive · 140 kW,Diesel,BMW Rad 5 520d mHEV xDrive A/T,Nové,,1,WBA51BL020WY04952,81021,62000,64000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,Rad 5,520d xDrive · 145 kW,Diesel,BMW Rad 5 Touring 520d mHEV xDrive A/T,Jazdené,2025,16653,WBA21GW090CU57035,,72500,74500,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,Rad 5,520d xDrive · 145 kW,Diesel,BMW Rad 5 Touring 520d mHEV xDrive A/T,Nové,,1,WBA21GW070CV94992,90236,81000,89000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,iX1,iX1 30 xDrive · 200 kW,Elektro,BMW iX1 xDrive 30,Jazdené,2024,1423,WBY61EF0705Y18547,,56000,58000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,iX1,iX1 30 xDrive · 225 kW,Elektro,BMW iX1 xDrive30,Jazdené,2024,9887,WBY61EF0805023412,,56500,58500,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X1,X1 20i sDrive · 125 kW,Benzín,BMW X1 sDrive20i,Nové,,1,WBA31EE0005752331,59892,54000,59000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Nové,,1,WBA11GR0609411571,72327,65000,72000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Nové,,1,WBA15GR0X0N455844,78387,69500,78000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X3,X3 40d xDrive · 223 kW,Diesel,BMW X3 40d xDrive,Nové,,1,WBA25GR000N396064,89413,77000,81000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X4,X4 20d xDrive · 140 kW,Diesel,BMW X4 xDrive20d mHEV A/T,Jazdené,2022,18509,WBA31CA0909N79668,,59500,60500,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d mHEV A/T,Jazdené,2022,33230,WBAJU810709J33773,,73000,77000,36
+2026-12-25,Weby dealerov,Nové v ponuke,Regnum PO + KE,X5,X5 40d xDrive · 250 kW,Diesel,BMW X5 xDrive40d mHEV A/T,Nové,,1,WBATH410109R32244,,,97000,0
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X6,X6 30d xDrive · 210 kW,Diesel,BMW X6 xDrive 30d mHEV A/T,Jazdené,2022,17413,WBAGT810309H13800,101622,82000,80000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,X6,X6 30d xDrive · 210 kW,Diesel,BMW X6 xDrive 30d mHEV A/T,Nové,,1,WBAGT810309E95891,,81000,99000,36
+2026-12-25,Weby dealerov,Zmena ceny,Regnum PO + KE,iX,iX M60 · 397 kW,Elektro,BMW iX M60,Jazdené,2023,15070,WBY31CF070CP66663,148912,99000,105000,36
 2026-12-24,Weby dealerov,Zmena ceny,Regnum PO + KE,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d mHEV A/T,Jazdené,2021,57336,WBAJU810509G25530,,47500,46000,35
 2026-12-24,Weby dealerov,Nové v ponuke,Regnum PO + KE,X6,X6 30d xDrive · 210 kW,Diesel,BMW X6 X6 xDrive30d,Jazdené,2023,138972,WBAGT810409P43059,,,41000,0
 2026-12-24,Weby dealerov,Zmena ceny,Regnum PO + KE,X7,X7 40d xDrive · 259 kW,Diesel,BMW X7 xDrive 40d mHEV A/T,Jazdené,2023,61828,WBA21EN0309S28529,,77500,75000,35
