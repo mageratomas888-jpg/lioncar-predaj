@@ -1,4 +1,11 @@
 datum,zdroj,udalost,dealer,model,motorizacia,palivo,nazov,typ,rok,km,vin,cennikova_cena,cena_pred,cena_po,dni_v_ponuke
+2026-12-30,Portál BMW (jazdené),Zmizlo z ponuky (predané),T.O.B.,Rad 3,330i xDrive · 180 kW,Benzín,BMW 330i xDrive Touring,Jazdené,2025,22488,WBA71FY080FV50527,66207,41500,,49
+2026-12-30,Portál BMW (jazdené),Nové v ponuke,MD-Bavaria Žilina,Rad 5,520d xDrive · 145 kW,Diesel,BMW 520d xDrive Sedan,Jazdené,2024,46535,WBA21FL030CT00759,94170,,46990,1
+2026-12-30,Portál BMW (jazdené),Nové v ponuke,MD-Bavaria Žilina,iX,iX 45 xDrive · 300 kW,Elektro,BMW iX xDrive45,Jazdené,2026,12450,WBY41CF020CX54957,108508,,75990,1
+2026-12-30,Portál BMW (jazdené),Nové v ponuke,MD-Bavaria Žilina,X7,X7 40d xDrive · 250 kW,Diesel,BMW X7 xDrive40d,Jazdené,2025,17988,WBA21EN0509276274,137094,,101990,1
+2026-12-30,Portál BMW (jazdené),Zmena ceny,LION CAR,X5,X5 30d xDrive · 210 kW,Diesel,BMW X5 xDrive30d,Jazdené,2022,122537,WBAJU810309L41813,104071,49995,47995,188
+2026-12-30,Portál BMW (jazdené),Zmena ceny,LION CAR,X5,X5 40d xDrive · 250 kW,Diesel,BMW X5 xDrive40d,Jazdené,2021,75919,WBATH410509J52232,105875,57955,49995,390
+2026-12-30,Portál BMW (jazdené),Zmizlo z ponuky (predané),Bavaria TT,Rad 5,530d xDrive · 195 kW,Diesel,BMW 530d xDrive Touring,Jazdené,2019,130217,WBAJN51060B266013,85815,21900,,55
 2026-12-29,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,Rad 3,330i xDrive · 180 kW,Benzín,BMW 330i xDrive Touring,Jazdené,2025,22488,WBA71FY080FV50527,66207,,41500,48
 2026-12-29,Weby dealerov,Nové v ponuke,T.O.B. + MD-Bavaria,Rad 5,530d xDrive · 195 kW,Diesel,BMW 530d xDrive,Jazdené,2019,89246,WBAJD11070B199630,82260,,25900,0
 2026-12-29,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,X1,X1 23d xDrive · 145 kW,Diesel,BMW X1 xDrive23d,Manažérske,2026,22634,WBA51EG0205566005,67785,,44790,27
