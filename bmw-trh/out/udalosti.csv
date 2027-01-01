@@ -1,4 +1,43 @@
 datum,zdroj,udalost,dealer,model,motorizacia,palivo,nazov,typ,rok,km,vin,cennikova_cena,cena_pred,cena_po,dni_v_ponuke
+2027-01-01,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,Rad 5,520d xDrive · 145 kW,Diesel,BMW 520d xDrive Sedan,Jazdené,2024,46535,WBA21FL030CT00759,94170,,46990,3
+2027-01-01,Weby dealerov,Odstránené (už predané),T.O.B. + MD-Bavaria,X1,X1 23d xDrive · 145 kW,Diesel,BMW X1 xDrive23d,Manažérske,2026,22634,WBA51EG0205566005,67785,44790,,30
+2027-01-01,Weby dealerov,Odstránené (už predané),T.O.B. + MD-Bavaria,X2,X2 20d xDrive · 110 kW,Diesel,BMW X2 xDrive20d,Manažérske,2025,22879,WBA51GN0705272517,61180,40990,,380
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,Rad 5,520d xDrive · 145 kW,Diesel,BMW Rad 5 Touring 520d mHEV xDrive A/T,Nové,,1,WBA21GW070CV94992,90236,89000,,43
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,i5,i5 M60 xDrive · 442 kW,Elektro,BMW i5 M60 xDrive Sedan,Nové,,1,WBY41FK090CS27540,119190,77000,,43
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,i5,i5 M60 xDrive · 442 kW,Elektro,BMW i5 M60 xDrive Touring,Predvádzacie,2026,15000,WBY31HH0X0CS31661,128907,86000,,43
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,X1,X1 23i xDrive · 160 kW,Benzín,BMW X1 xDrive23i,Nové,,1,WBA61EE0X05601204,68500,,,43
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Nové,,3,WBA15GR030N454910,77518,69000,,43
+2027-01-01,Weby dealerov,Zmizlo z ponuky (predané),Regnum PO + KE,X6,X6 40i xDrive · 280 kW,Benzín,BMW X6 xDrive 40i mHEV A/T,Nové,,1,WBA31EX0209303545,,120000,,43
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,Rad 2,218i · 103 kW,Benzín,BMW 218i Gran Coupé,Jazdené,2024,19400,WBA11AK0207R41555,52760,27999,27499,59
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,Rad 2,220i · 115 kW,Benzín,BMW 220i Gran Coupé,Jazdené,2025,35300,WBA31GH0907T47399,,32999,32499,51
+2027-01-01,Weby dealerov,Nové v ponuke,Auto Palace Bratislava,Rad 3,320d xDrive · 140 kW,Diesel,BMW 320d xDrive Touring,Jazdené,2024,48000,WBA31FZ030FT63418,76990,,43999,1
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,iX1,iX1 20 eDrive · 150 kW,Elektro,BMW iX1 eDrive20,Jazdené,2024,49500,WBY71EG0305Z27154,,39999,39499,51
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,iX1,iX1 20 eDrive · 150 kW,Elektro,BMW iX1 eDrive20,Jazdené,2024,29000,WBY71EG0805Z17476,,42499,41999,51
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 xDrive20d,Jazdené,2025,26900,WBA15GR060N341968,,50999,50499,51
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,X3,X3 20i xDrive · 140 kW,Benzín,BMW X3 xDrive20i,Jazdené,2025,17400,WBA35GP010N342344,,51999,51499,51
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 xDrive20d,Jazdené,2025,21200,WBA11GR0909003937,,53999,53499,51
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,X4,X4 30d xDrive · 210 kW,Diesel,BMW X4 xDrive30d,Jazdené,2023,89100,WBA61CA0409R31598,,33999,33499,22
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,M3,M3 M Competition xDrive · 375 kW,Benzín,BMW M3 Competition xDrive,Jazdené,2023,39300,WBS41AY040FP87792,,72999,72499,32
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,MINI,Mini Countryman S ALL4 · 150 kW,Benzín,Mini Countryman S ALL4,Jazdené,2024,30300,WMW21GA0307R34378,,33499,32999,38
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,MINI,Mini JCW Aceman E · 190 kW,Elektro,Mini JCW Aceman E,Jazdené,2026,14800,WMW21HF0XSTB20126,50841,37999,36999,16
+2027-01-01,Weby dealerov,Zmena ceny,Auto Palace Bratislava,Volvo,Volvo XC40 · 145 kW,Benzín,Volvo XC40,Jazdené,2021,85600,YV1XZK9VCM2527765,,22999,22499,36
+2027-01-01,Portál BMW (jazdené),Nové v ponuke,MD-Bavaria Žilina,Rad 7,740d xDrive · 230 kW,Diesel,BMW 740d xDrive Sedan,Jazdené,2026,15000,WBA21HZ000CZ42410,181209,,159627,1
+2027-01-01,Portál BMW (jazdené),Zmizlo z ponuky (predané),MD-Bavaria Žilina,X1,X1 23d xDrive · 145 kW,Diesel,BMW X1 xDrive23d,Jazdené,2025,22634,WBA51EG0205566005,67785,44790,,30
+2027-01-01,Portál BMW (jazdené),Zmizlo z ponuky (predané),MD-Bavaria Žilina,X2,X2 20d xDrive · 110 kW,Diesel,BMW X2 xDrive20d,Jazdené,2025,22879,WBA51GN0705272517,61180,40990,,380
+2027-01-01,Portál BMW (jazdené),Nové v ponuke,Auto Palace Bratislava,Rad 3,320d xDrive · 140 kW,Diesel,BMW 320d xDrive,Jazdené,2024,43000,WBA31FZ030FT63418,76990,,47999,1
+2027-01-01,Portál BMW (jazdené),Nové v ponuke,Auto Palace Bratislava,X1,X1 20d xDrive · 140 kW,Diesel,BMW X1 xDrive20d,Jazdené,2018,121300,WBAJJ11080EF63449,,,18999,1
+2027-01-01,Portál BMW (jazdené),Nové v ponuke,Auto Palace Bratislava,X1,X1 18d xDrive · 110 kW,Diesel,BMW X1 xDrive18d,Jazdené,2020,111000,WBA31AD0105S31175,50115,,20999,1
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,X4,X4 30d xDrive · 210 kW,Diesel,BMW X4 xDrive30d,Jazdené,2023,89100,WBA61CA0409R31598,78126,33999,33499,22
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,M3,M3 M Competition xDrive · 375 kW,Benzín,BMW M3 Competition M xDrive Sedan,Jazdené,2023,39300,WBS41AY040FP87792,123504,72999,72499,32
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,Rad 2,220 · 115 kW,Benzín,BMW 220,Jazdené,2025,35300,WBA31GH0907T47399,53340,32999,32499,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Jazdené,2025,26900,WBA15GR060N341968,,50999,50499,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,X3,X3 20d xDrive · 145 kW,Diesel,BMW X3 20d xDrive,Jazdené,2025,21200,WBA11GR0909003937,,53999,53499,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,X3,X3 20 xDrive · 140 kW,Benzín,BMW X3 20 xDrive,Jazdené,2025,17400,WBA35GP010N342344,,51999,51499,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,iX1,iX1 20 eDrive · 150 kW,Elektro,BMW iX1 eDrive20,Jazdené,2024,49500,WBY71EG0305Z27154,57878,39999,39499,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,iX1,iX1 20 eDrive · 150 kW,Elektro,BMW iX1 eDrive20,Jazdené,2024,29000,WBY71EG0805Z17476,58570,42499,41999,51
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,Rad 2,218i · 100 kW,Benzín,BMW 218i,Jazdené,2024,16400,WBA11AK0207R41555,,27999,27499,59
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,MINI,MINI Aceman John Cooper Works Aceman E · 190 kW,Elektro,MINI John Cooper Works Aceman E,Jazdené,2026,14800,WMW21HF0XSTB20126,46147,37999,36999,16
+2027-01-01,Portál BMW (jazdené),Zmena ceny,Auto Palace Bratislava,MINI,MINI Countryman Countryman S ALL4 · 150 kW,Benzín,MINI Countryman S ALL4,Jazdené,2024,30300,WMW21GA0307R34378,,33499,32999,38
 2026-12-31,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,X5,X5 30d xDrive · 219 kW,Diesel,BMW X5 xDrive30d,Predvádzacie,2025,15200,WBA11EV0409129827,118021,,83021,23
 2026-12-31,Weby dealerov,Rezervované,T.O.B. + MD-Bavaria,Rad 2,223 xDrive · 150 kW,Benzín,BMW 223 xDrive Gran Coupe,Manažérske,2026,11493,WBA71GG0507V29037,58261,,39975,50
 2026-12-31,Weby dealerov,Nové v ponuke,T.O.B. + MD-Bavaria,Rad 5,520d xDrive · 145 kW,Diesel,BMW 520d xDrive Sedan,Jazdené,2024,46535,WBA21FL030CT00759,94170,,46990,2
